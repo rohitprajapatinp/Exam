@@ -70,7 +70,7 @@ $members = $stmt->fetchAll();
 </form>
 
 <footer>
-    <p>© 2026 Rohit Prajapati. All rights reserved.</p>
+    <p>2026 Rohit Prajapati. All rights reserved.</p>
 </footer>
 
 <script>

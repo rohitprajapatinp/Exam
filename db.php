@@ -1,13 +1,12 @@
 <?php
 function dbConnect() {
 
-    $server = "mysql:host=localhost;dbname=gym_db;charset=utf8mb4";
-    $username = "root";
-    $password = "";
+    $server = "mysql:host=localhost;dbname=np03cs4a240166;";
+    $username = "np03cs4a240166";
+    $password = "J4w8W04Lcu";
 
     try {
         $con = new PDO($server, $username, $password);
-        $con->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
         $con->exec("
             CREATE TABLE IF NOT EXISTS members (
