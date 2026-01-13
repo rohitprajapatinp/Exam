@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    padding: 20px;
+}
+
+h2 {
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    width: 350px;
+    margin-bottom: 30px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-shadow: 0px 3px 5px 10px gray;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+table {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+table th {
+    background-color: lightblue;
+    color: white;
+}
+
+table th,
+table td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: center;
+}
+
+a {
+    color: darkblue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
